@@ -735,9 +735,9 @@ export default function TeamsPage() {
                     required
                   >
                     <option value="" className="bg-background text-foreground">Select Role</option>
-                    <option value="owner" className="bg-background text-foreground">Owner</option>
-                    <option value="client" className="bg-background text-foreground">Client</option>
-                    <option value="pm" className="bg-background text-foreground">Project Manager</option>
+                    <option value="lead" className="bg-background text-foreground">Lead</option>
+                    <option value="logistics" className="bg-background text-foreground">Logistics</option>
+                    <option value="pm" className="bg-background text-foreground">Assistant PM</option>
                   </select>
                 </div>
 

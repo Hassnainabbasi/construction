@@ -268,3 +268,7 @@ END $$;
 
 -- Success message
 SELECT 'Project table and related tables updated to use integer IDs successfully!' as message;
+
+
+
+

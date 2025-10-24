@@ -47,3 +47,7 @@ $$ LANGUAGE plpgsql SECURITY DEFINER;
 
 -- Test the function
 SELECT 'Function created successfully! You can now call create_user_profile() from your application.' as message;
+
+
+
+

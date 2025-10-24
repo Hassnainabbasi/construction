@@ -47,3 +47,7 @@ SELECT COUNT(*) as auth_user_count FROM auth.users;
 SELECT id, email, created_at 
 FROM auth.users 
 LIMIT 5;
+
+
+
+

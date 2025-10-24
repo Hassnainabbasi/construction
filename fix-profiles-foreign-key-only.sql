@@ -20,3 +20,7 @@ AND contype = 'f';
 
 -- Success message
 SELECT 'Foreign key constraint fixed! Profiles table now correctly references auth.users' as message;
+
+
+
+

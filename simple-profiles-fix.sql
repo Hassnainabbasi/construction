@@ -11,3 +11,7 @@ FOREIGN KEY (id) REFERENCES auth.users(id) ON DELETE CASCADE;
 
 -- Verify it worked
 SELECT 'Foreign key constraint fixed! You can now insert profiles manually.' as message;
+
+
+
+

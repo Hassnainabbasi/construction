@@ -92,3 +92,7 @@ CREATE TRIGGER on_auth_user_created
 
 -- Success message
 SELECT 'SUCCESS: Profiles table fixed! All existing users now have profiles, and new users will get profiles automatically.' as result;
+
+
+
+

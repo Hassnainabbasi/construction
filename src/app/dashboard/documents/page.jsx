@@ -536,7 +536,7 @@ const filteredDocs = documents.filter((doc) => {
       </div>
 
       {/* Table */}
-      <div className="bg-white border rounded-lg shadow-sm overflow-x-auto">
+      <div className="bg-white dark:text-black border rounded-lg shadow-sm overflow-x-auto">
         <table className="min-w-full divide-y divide-gray-200">
           <thead className="bg-gray-50">
             <tr>

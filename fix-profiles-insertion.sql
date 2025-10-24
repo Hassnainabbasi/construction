@@ -42,3 +42,7 @@ CREATE TRIGGER on_auth_user_created
 
 -- Step 6: Test the setup
 SELECT 'Profiles table fixed! New users will automatically get profiles created.' as message;
+
+
+
+

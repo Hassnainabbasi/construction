@@ -40,3 +40,7 @@ AND contype = 'f';
 -- Step 6: Test if we can insert a profile (this will show if the constraint works)
 -- Note: This will fail if the user doesn't exist in auth.users, which is expected
 SELECT 'Foreign key constraint fixed! Now profiles.id references auth.users.id' as message;
+
+
+
+

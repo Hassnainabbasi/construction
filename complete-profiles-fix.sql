@@ -63,3 +63,7 @@ SELECT COUNT(*) as auth_users_count FROM auth.users;
 -- Step 7: Show success message
 SELECT 'SUCCESS: Profiles table foreign key constraint fixed!' as result;
 SELECT 'The profiles.id now correctly references auth.users.id' as details;
+
+
+
+
